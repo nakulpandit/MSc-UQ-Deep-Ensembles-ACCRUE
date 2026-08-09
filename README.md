@@ -11,6 +11,8 @@ Comparing two approaches to uncertainty quantification in neural-network regress
 - `deep_ensembles.ipynb` — implementation and evaluation of Deep Ensembles
 - `accrue.ipynb` — implementation and evaluation of ACCRUE
 - `comparison.ipynb` — controlled comparison of both methods
+- `real_data_comparison.ipynb` — paired real-data benchmark on the UCI
+  Combined Cycle Power Plant dataset
 - `requirements.txt` — Python dependencies
 
 ## Research objective
@@ -37,6 +39,27 @@ Initial metrics will include:
 - mean prediction-interval width;
 - calibration behaviour;
 - uncertainty under distribution shift.
+
+## Real-data phase
+
+`real_data_comparison.ipynb` extends the controlled comparison to a real
+engineering regression dataset used in the original Deep Ensembles paper. It
+contains:
+
+- a conventional paired 80/10/10 random split;
+- a temperature-based shift experiment with held-out ID, near-OOD, and
+  far-OOD test regions;
+- Deep Ensembles and ACCRUE trained with identical splits and train-only
+  normalisation;
+- RMSE, Gaussian NLL, CRPS, calibration MAE, 68%/95% coverage, interval width,
+  uncertainty-error rank correlation, and computational-cost measurements;
+- paired differences and paired bootstrap 95% confidence intervals;
+- saved predictions, tables, configuration, and diagnostic figures under
+  `results/real_data/power_plant/`.
+
+The notebook starts in `RUN_MODE = "check"`, which performs a reduced pipeline
+test. After that run succeeds, change it to `RUN_MODE = "full"` for the final
+20-seed, five-member experiment.
 
 ## Installation
 

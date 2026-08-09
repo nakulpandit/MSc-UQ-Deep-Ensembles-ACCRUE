@@ -7,3 +7,4 @@ scipy>=1.11
 scikit-learn>=1.4
 torch>=2.2
 tqdm>=4.66
+ucimlrepo>=0.0.7
