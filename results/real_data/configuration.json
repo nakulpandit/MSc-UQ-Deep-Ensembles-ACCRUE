@@ -1,0 +1,48 @@
+{
+  "run_mode": "full",
+  "datasets": [
+    "power_plant",
+    "concrete",
+    "energy"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "split": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "deep_ensemble_members": 5,
+  "accrue_uncertainty_candidates": 5,
+  "hidden_size": 50,
+  "max_epochs": 1000,
+  "patience": 80,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "device": "mps",
+  "python_version": "3.14.3",
+  "numpy_version": "2.5.1",
+  "pandas_version": "3.0.5",
+  "scipy_version": "1.18.0",
+  "torch_version": "2.13.0"
+}
